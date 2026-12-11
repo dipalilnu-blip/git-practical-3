@@ -1,4 +1,4 @@
-# Git Practical 3 - C++ Project - Version A
+# C++ Greeting Project
 
 ## Project Description
 
