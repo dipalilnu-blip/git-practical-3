@@ -13,3 +13,8 @@ int main() {
     greet(student);
     return 0;
 }
+
+void farewell(string name) {
+    cout << "Goodbye, " << name << "! See you next time." << endl;
+}
+
